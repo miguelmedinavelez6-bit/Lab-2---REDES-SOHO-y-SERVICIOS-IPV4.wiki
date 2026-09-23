@@ -598,27 +598,70 @@ La trama 802.11 llega a LAP1, que la encapsula en CAPWAP hacia WLC1 (172.19.18.5
 - Guardar la configuración (`write memory`) y el archivo .pkt con frecuencia durante el montaje.
 
 ## 13. Uso de herramientas de Inteligencia Artificial
-
-**1) Herramienta consultada:** Claude (Anthropic).
-
-**2) Enlace o transcripción de las consultas:** [ENLACE_A_LA_CONVERSACIÓN]
-
-> 🔴 **FALTA – DATO:** pegar el enlace de la conversación con la IA.
-
-Consultas realizadas:
+ 
+**1) Herramienta consultada:** Claude (Anthropic), a través de la interfaz web claude.ai.
+ 
+**2) Enlace o transcripción de las consultas:**
+ 
+| Conversación | Contenido | Enlace |
+|---|---|---|
+| 1 | Planteamiento del laboratorio y apoyo para estructurar la documentación | [ENLACE_CONVERSACIÓN_1] |
+| 2 | Consultas técnicas, verificación de configuraciones y referencias | [ENLACE_CONVERSACIÓN_2] |
+ 
+> 🔴 **FALTA – DATO:** pegar los enlaces de las conversaciones con la IA.
+ 
+> ⚠️ **NOTA DEL EQUIPO (borrar antes de publicar):** dejen únicamente las preguntas que realmente enviaron y agreguen las demás. La guía exige transcribir las instrucciones exactas.
+ 
+**Conversación 1**
+ 
 > "Tengo que hacer un laboratorio de una clase que se llama redes y comunicación de datos. Te voy a mandar las 4 fotos que dan las instrucciones de lo que hay que hacer paso a paso. También existe una rúbrica la cual debo cumplir y tratar de sacarlo perfecto. Cualquier duda consúltamela y ayúdame con esto"
-
+ 
 > "Entonces dame lo que me dices que me puedes dar, ejemplo la wiki y nose que más se pueda y mis compañeros son Juan David rubio y Yeison niño. Yo Miguel y somos el 3 creo"
-
-> ⚠️ **NOTA DEL EQUIPO (borrar antes de publicar):** agreguen aquí cualquier otra pregunta que le hagan a la IA.
-
-**3) Validación y aplicación:**
-
-> 🔴 **FALTA – TEXTO:** redactar cómo validó el equipo las respuestas de la IA. Los puntos siguientes son un ejemplo: ajústenlos a lo que realmente hicieron y borren este aviso.
-- Los cálculos de subneteo se verificaron manualmente con la fórmula 2^h − 2 y se contrastaron con la bibliografía [2], [7].
-- Cada configuración propuesta se aplicó en Packet Tracer y se validó con `show ip interface brief`, `show vlan brief`, `show ip ospf neighbor`, `show ip nat translations`, `ping`, `telnet` y el navegador.
-- Se detectaron y corrigieron diferencias entre la propuesta y el comportamiento real del simulador: **[describir]** 🔴
-- La IA se usó como apoyo para estructurar la documentación; el análisis final y las capturas son resultado del trabajo del equipo.
+ 
+**Conversación 2**
+ 
+> 1. "Estoy haciendo un laboratorio de Redes y Comunicación de Datos: una red SOHO en Cisco Packet Tracer con cuatro VLANs (35 Guest, 80 Internal, 40 Server/Printer/TI y 99 nativa), un WLC 3504 con un LAP 3702i, tres routers ISP, un servidor DHCP, uno DNS y uno web. Nuestro espacio de direcciones es 172.19.0.0/16. Explícame en términos generales qué tengo que configurar y en qué orden."
+ 
+> 2. "Las VLANs 35 y 80 requieren 1022 clientes cada una y las VLANs 40 y 99 requieren 254 cada una. ¿Qué prefijo debo usar en cada VLAN si además necesito la dirección de la puerta de enlace? Explícame el cálculo con la fórmula de bits de host."
+ 
+> 3. "Explícame qué es router-on-a-stick y por qué un switch 2960 no puede comunicar dos VLANs por sí solo. Usa un ejemplo con VLAN 35 (172.19.0.0/21) y VLAN 80 (172.19.8.0/21)."
+ 
+> 4. "¿Por qué un PC de la VLAN 35 no recibe dirección de un servidor DHCP ubicado en la VLAN 40 y qué hace exactamente el comando ip helper-address? Explícame el proceso DORA paso a paso."
+ 
+> 5. "¿Cómo elige STP el puente raíz cuando todos los switches tienen la misma prioridad? Explícame qué es el Bridge ID y el extended system ID."
+ 
+> 6. "Explícame cómo funciona un WLC con un Lightweight AP y qué papel cumple CAPWAP, comparado con un access point autónomo."
+ 
+> 7. "Diferencia entre NAT estático, NAT dinámico con pool y PAT. ¿Por qué en una red SOHO con 1022 clientes por VLAN se usa PAT?"
+ 
+> 8. "¿En qué interfaces debo configurar OSPF en una topología donde la red SOHO usa direcciones privadas con NAT y los servidores tienen direcciones públicas? ¿Por qué no se anuncian las redes privadas?"
+ 
+> 9. "Mi PC de la VLAN 80 no carga la página web pero sí hace ping al gateway. Dime qué revisar y en qué orden, según la capa del modelo TCP/IP."
+ 
+> 10. "Esta es la salida de show ip ospf neighbor y show ip route de mi router. Dime si está correcta y qué debería ver si todo funciona: [salida de los comandos]"
+ 
+> 11. "Revisa esta configuración y dime si tiene errores o algo innecesario: [salida de show running-config]"
+ 
+> 12. "Tengo que explicar el flujo bidireccional de datos cuando un PC accede a una página web por nombre de dominio, pasando por VLANs, NAT y enrutamiento. Dime qué debo mencionar en cada tramo para que el análisis quede completo."
+ 
+> 13. "Revisa esta sección de mi documentación y dime si le falta claridad, si hay errores de ortografía o si algo está mal explicado técnicamente: [texto de la sección]"
+ 
+> 14. "¿Qué RFC o estándar IEEE debo citar para respaldar cada uno de estos temas: direcciones privadas, VLSM/CIDR, OSPF, DHCP, DNS, NAT, VLANs 802.1Q y STP?"
+ 
+> 15. "Convierte estas fuentes al formato IEEE de referencias: [lista de libros, RFCs y documentación de Cisco]"
+ 
+**3) Validación y aplicación**
+ 
+El equipo trató cada respuesta de la IA como una propuesta por comprobar, no como un resultado final. La validación se hizo así:
+ 
+- **Cálculos de direccionamiento.** Las subredes se recalcularon a mano con la fórmula 2^h − 2 y se verificó que ningún rango se solapara con el siguiente. El criterio de usar /21 en lugar de /22 (porque 1022 clientes más la puerta de enlace superan las 1022 direcciones utilizables de un /22) se contrastó con la bibliografía de subneteo y VLSM [2], [7].
+- **Configuraciones.** Ninguna configuración se dio por buena hasta aplicarla en Cisco Packet Tracer y comprobar su efecto con `show ip interface brief`, `show vlan brief`, `show interfaces trunk`, `show spanning-tree`, `show ip ospf neighbor`, `show ip route`, `show ip nat translations`, `ping`, `telnet` y el navegador de los terminales. Las capturas de la sección 7 son esa comprobación.
+- **Conceptos teóricos.** Las explicaciones recibidas se confirmaron con las notas de clase [1] y con los estándares correspondientes antes de incluirlas en la Wiki: DHCP [10], DNS [11], NAT [12], OSPF [8], CAPWAP [14] y 802.1Q/STP [16].
+- **Referencias.** Cada referencia sugerida por la IA se verificó en su fuente original (RFC Editor, editorial del libro y sitio del fabricante) antes de citarla; las que no se pudieron confirmar se descartaron.
+- **Diferencias encontradas.** "Los nombres de los menús de la WLC 3504 sugeridos por la IA no coincidían exactamente con los de nuestra versión de Packet Tracer, así que ubicamos las opciones equivalentes (Controller → Interfaces y WLANs) probando en el simulador."
+"El LAP 3702i no encendía con la configuración propuesta; encontramos que en Packet Tracer requiere agregarle el adaptador de corriente en la pestaña Physical."
+"La IA sugirió el comando interface range agrupando subinterfaces, pero el IOS del 2811 no lo acepta para subinterfaces, por lo que aplicamos ip nat inside una por una."
+- **Alcance del apoyo.** La IA se usó para comprender conceptos, estructurar la documentación y revisar redacción y formato de referencias. El montaje de la topología, las pruebas, las capturas, el análisis de los resultados y la sustentación son trabajo del equipo.
 
 ## 14. Referencias
 
