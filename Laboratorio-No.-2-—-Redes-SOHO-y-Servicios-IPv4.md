@@ -605,12 +605,9 @@ La trama 802.11 llega a LAP1, que la encapsula en CAPWAP hacia WLC1 (172.19.18.5
  
 | Conversación | Contenido | Enlace |
 |---|---|---|
-| 1 | Consultas técnicas, verificación de configuraciones y referencias | [ENLACE_CONVERSACIÓN_1] |
+| 1 | Consultas técnicas, verificación de configuraciones y referencias | [https://claude.ai/share/683ae7ee-c7c9-4243-9ada-dd219d07f482] |
  
-> 🔴 **FALTA – DATO:** pegar los enlaces de las conversaciones con la IA.
  
-> ⚠️ **NOTA DEL EQUIPO (borrar antes de publicar):** dejen únicamente las preguntas que realmente enviaron y agreguen las demás. La guía exige transcribir las instrucciones exactas.
-  
 **Conversación 1**
  
 > 1. "Estoy haciendo un laboratorio de Redes y Comunicación de Datos: una red SOHO en Cisco Packet Tracer con cuatro VLANs (35 Guest, 80 Internal, 40 Server/Printer/TI y 99 nativa), un WLC 3504 con un LAP 3702i, tres routers ISP, un servidor DHCP, uno DNS y uno web. Nuestro espacio de direcciones es 172.19.0.0/16. Explícame en términos generales qué tengo que configurar y en qué orden."
