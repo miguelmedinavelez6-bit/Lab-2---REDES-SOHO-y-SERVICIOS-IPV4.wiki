@@ -568,8 +568,6 @@ La trama 802.11 llega a LAP1, que la encapsula en CAPWAP hacia WLC1 (172.19.18.5
 
 ## 10. Retos presentados
 
-> ⚠️ **NOTA DEL EQUIPO (borrar antes de publicar):** dejen solo los retos que realmente tuvieron y agreguen los propios. La rúbrica valora que se clasifiquen por capa TCP/IP.
-
 | Capa TCP/IP | Problema | Causa | Solución |
 |---|---|---|---|
 | Acceso a la red (física) | No se podía insertar el WIC-2T | El router estaba encendido | Apagar, insertar el módulo y encender |
