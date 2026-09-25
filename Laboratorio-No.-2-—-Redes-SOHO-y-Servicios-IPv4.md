@@ -605,20 +605,13 @@ La trama 802.11 llega a LAP1, que la encapsula en CAPWAP hacia WLC1 (172.19.18.5
  
 | Conversación | Contenido | Enlace |
 |---|---|---|
-| 1 | Planteamiento del laboratorio y apoyo para estructurar la documentación | [ENLACE_CONVERSACIÓN_1] |
-| 2 | Consultas técnicas, verificación de configuraciones y referencias | [ENLACE_CONVERSACIÓN_2] |
+| 1 | Consultas técnicas, verificación de configuraciones y referencias | [ENLACE_CONVERSACIÓN_1] |
  
 > 🔴 **FALTA – DATO:** pegar los enlaces de las conversaciones con la IA.
  
 > ⚠️ **NOTA DEL EQUIPO (borrar antes de publicar):** dejen únicamente las preguntas que realmente enviaron y agreguen las demás. La guía exige transcribir las instrucciones exactas.
- 
+  
 **Conversación 1**
- 
-> "Tengo que hacer un laboratorio de una clase que se llama redes y comunicación de datos. Te voy a mandar las 4 fotos que dan las instrucciones de lo que hay que hacer paso a paso. También existe una rúbrica la cual debo cumplir y tratar de sacarlo perfecto. Cualquier duda consúltamela y ayúdame con esto"
- 
-> "Entonces dame lo que me dices que me puedes dar, ejemplo la wiki y nose que más se pueda y mis compañeros son Juan David rubio y Yeison niño. Yo Miguel y somos el 3 creo"
- 
-**Conversación 2**
  
 > 1. "Estoy haciendo un laboratorio de Redes y Comunicación de Datos: una red SOHO en Cisco Packet Tracer con cuatro VLANs (35 Guest, 80 Internal, 40 Server/Printer/TI y 99 nativa), un WLC 3504 con un LAP 3702i, tres routers ISP, un servidor DHCP, uno DNS y uno web. Nuestro espacio de direcciones es 172.19.0.0/16. Explícame en términos generales qué tengo que configurar y en qué orden."
  
